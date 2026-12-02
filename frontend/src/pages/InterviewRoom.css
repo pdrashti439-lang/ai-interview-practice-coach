@@ -1,0 +1,286 @@
+
+.interview-page {
+  min-height: 100vh;
+  background: #f4f6fb;
+  padding: 35px 20px;
+  font-family: Arial, sans-serif;
+  color: #20243a;
+}
+
+.interview-top {
+  max-width: 850px;
+  margin: 0 auto 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.back-btn {
+  border: none;
+  background: transparent;
+  color: #555;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.interview-role {
+  font-weight: bold;
+  font-size: 17px;
+}
+
+.difficulty,
+.topic-tag {
+  background: #e9eaff;
+  color: #5554c8;
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.interview-card,
+.result-card {
+  max-width: 850px;
+  margin: auto;
+  padding: 35px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(30, 40, 90, 0.07);
+}
+
+.question-progress {
+  display: flex;
+  justify-content: space-between;
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.progress-track {
+  width: 100%;
+  height: 7px;
+  background: #e9eaf1;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #625cf5;
+  transition: width 0.3s;
+}
+
+.question-label {
+  margin-top: 35px;
+  color: #7775d9;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.question-text {
+  font-size: 25px;
+  line-height: 1.5;
+  margin: 12px 0 20px;
+}
+
+.topic-tag {
+  display: inline-block;
+  margin-bottom: 25px;
+}
+
+.answer-label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.answer-input {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #dfe1eb;
+  border-radius: 12px;
+  padding: 16px;
+  font-size: 15px;
+  font-family: inherit;
+  resize: vertical;
+  outline: none;
+}
+
+.answer-input:focus {
+  border-color: #625cf5;
+  box-shadow: 0 0 0 3px rgba(98, 92, 245, 0.1);
+}
+
+.primary-btn {
+  border: none;
+  background: #625cf5;
+  color: white;
+  padding: 13px 24px;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 22px;
+}
+
+.primary-btn:hover {
+  background: #5049df;
+}
+
+.primary-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.submit-btn {
+  width: 100%;
+}
+
+.error-message {
+  color: #d93045;
+  margin-top: 12px;
+}
+
+.evaluation-section {
+  margin-top: 25px;
+}
+
+.score-box {
+  background: #f0efff;
+  padding: 20px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #514bd1;
+}
+
+.score-box strong {
+  font-size: 27px;
+}
+
+.feedback-box {
+  background: #f8f9fc;
+  padding: 18px;
+  border-radius: 12px;
+  margin-top: 16px;
+  line-height: 1.6;
+}
+
+.feedback-box h3 {
+  margin-top: 0;
+}
+
+.feedback-box li {
+  margin-bottom: 8px;
+}
+
+.sample-answer {
+  background: #f0faf5;
+}
+
+.interview-loading {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  font-family: Arial, sans-serif;
+}
+
+.result-card {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.result-icon {
+  font-size: 50px;
+}
+
+.result-role {
+  color: #777;
+}
+
+.final-score {
+  background: #f0efff;
+  padding: 25px;
+  border-radius: 12px;
+  margin: 25px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: #514bd1;
+}
+
+.final-score strong {
+  font-size: 36px;
+}
+
+.summary-text {
+  line-height: 1.7;
+  color: #555;
+  text-align: left;
+}
+
+@media (max-width: 600px) {
+  .interview-card,
+  .result-card {
+    padding: 22px;
+  }
+
+  .question-text {
+    font-size: 20px;
+  }
+}
+
+
+/* Interview countdown timer */
+
+.interview-timer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background: #f0eaff;
+  border: 1px solid #e3d8ff;
+  border-radius: 14px;
+  padding: 18px;
+  margin: 25px 0;
+  color: #6545bd;
+}
+
+.interview-timer span {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.interview-timer strong {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.interview-timer small {
+  font-size: 12px;
+  text-align: center;
+}
+
+.interview-timer.timer-warning {
+  background: #fff0ed;
+  border-color: #ffccc2;
+  color: #d94a36;
+}
+
+@media (max-width: 600px) {
+  .interview-timer {
+    padding: 14px;
+  }
+
+  .interview-timer strong {
+    font-size: 28px;
+  }
+}
